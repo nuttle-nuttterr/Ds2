@@ -1,14 +1,14 @@
 # 📺 Tamil & English IPTV
-**Last Updated:** 2026-11-29 20:14:44 UTC
+**Last Updated:** 2026-11-30 02:48:56 UTC
 
-**Live Working Channels:** 112
+**Live Working Channels:** 119
 
 | Category | Channels |
 | --- | --- |
 | Tamil - General Entertainment (GEC) | 4 |
 | Tamil - Movies | 3 |
 | Tamil - News | 2 |
-| Tamil - Local | 94 |
+| Tamil - Local | 101 |
 | Tamil - Spiritual & Devotional | 1 |
 | English - News | 2 |
 | English - Kids | 4 |
