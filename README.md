@@ -1,7 +1,7 @@
 # 📺 Tamil & English IPTV
-**Last Updated:** 2026-12-18 04:06:43 UTC
+**Last Updated:** 2026-12-18 12:25:30 UTC
 
-**Live Working Channels:** 114
+**Live Working Channels:** 113
 
 | Category | Channels |
 | --- | --- |
@@ -11,5 +11,5 @@
 | Tamil - Local | 94 |
 | Tamil - Spiritual & Devotional | 1 |
 | English - News | 2 |
-| English - Kids | 5 |
+| English - Kids | 4 |
 | English - Infotainment | 3 |
